@@ -1,7 +1,7 @@
 PERSONNES
-Nom
-Prénom
-Sexe
+Nom/
+Prénom/
+Sexe/
 Nom d'artiste
 Date de naissance 
 Date de décès
