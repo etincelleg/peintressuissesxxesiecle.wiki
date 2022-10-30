@@ -1,0 +1,1 @@
+https://fr.wikipedia.org/wiki/Catégorie:Peintre_suisse_du_XXe_siècle
